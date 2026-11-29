@@ -1,4 +1,4 @@
-// Updated: 2026-11-28 20:30:15
+// Updated: 2026-11-28 21:00:01
 "use client";
 
 export default function Error({
