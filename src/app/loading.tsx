@@ -1,4 +1,4 @@
-// Updated: 2026-12-06 11:30:21
+// Updated: 2026-12-06 12:30:09
 export default function Loading() {
   return (
     <div className="flex items-center justify-center min-h-screen bg-[#0a0a0a]">
