@@ -1,4 +1,4 @@
-// Updated: 2026-12-20 00:30:14
+// Updated: 2026-12-20 01:00:08
 import { languages as courses } from "@/lib/data/courses";
 import { notFound } from "next/navigation";
 import Slideshow from "@/components/courses/slideshow";
